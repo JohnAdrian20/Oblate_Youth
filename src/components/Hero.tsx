@@ -50,7 +50,7 @@ export const Hero: React.FC<HeroProps> = ({ currentLang }) => {
           className="w-full h-full object-cover object-center scale-105 transform motion-safe:transition-transform duration-700"
         >
           <source
-            src="/assets/hero_video.mp4"
+            src="/assets/hero_video.mp4?v=2"
             type="video/mp4"
           />
           Your browser does not support the video tag.
